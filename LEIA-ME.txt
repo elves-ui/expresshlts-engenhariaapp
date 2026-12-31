@@ -1,0 +1,21 @@
+SITE HLTS — instruções rápidas
+
+Arquivos:
+- index.html: página principal de uma página, com seções e navegação por âncoras.
+- sobre.html: página institucional separada.
+- privacidade.html: política de privacidade.
+- termos.html: termos de uso.
+- assets/css/style.css: identidade visual e responsividade.
+
+Como publicar:
+1. Envie a pasta inteira para a hospedagem, mantendo a estrutura.
+2. Configure o domínio para abrir index.html.
+3. Substitua as imagens ilustrativas pelas imagens oficiais que serão enviadas.
+4. Confirme os dados cadastrais e os canais de contato antes de publicar.
+5. Revise juridicamente Política de Privacidade e Termos de Uso.
+6. Se instalar Google Ads/Analytics, pixels, cookies ou formulários, atualize a política e configure consentimento/cookies conforme aplicável.
+
+Observação:
+- Bootstrap 5.3.3 e Bootstrap Icons são carregados por CDN.
+- As fotos remotas atuais são imagens ilustrativas do Unsplash; confirme a licença vigente e/ou substitua pelas imagens que a empresa possui autorização para usar.
+- Não há formulário nem rastreamento de marketing configurados neste modelo.
